@@ -35,7 +35,7 @@ class _LoginPageState extends State<LoginPage> {
           // Text("OR",style: TextStyle(color: Colors.grey),),
                     Padding(
             padding: const EdgeInsets.all(8.0),
-            child: Container(
+            child: SizedBox(
               height: 50,
               width: 500,
               child: ElevatedButton(

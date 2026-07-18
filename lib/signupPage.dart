@@ -66,7 +66,7 @@ class _SignUpPageState extends State<SignUpPage> {
 
           Padding(
             padding: const EdgeInsets.all(8.0),
-            child: Container(
+            child: SizedBox(
               height: 50,
               width: 500,
               child: ElevatedButton(
